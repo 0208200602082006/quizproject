@@ -1,0 +1,82 @@
+body {
+    background: radial-gradient(circle at top, #0f172a, #020617);
+    font-family: 'Segoe UI', sans-serif;
+    color: #e5e7eb;
+}
+
+.typing-wrapper {
+    max-width: 900px;
+    margin: auto;
+    padding: 30px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 42px;
+    color: #6366f1;
+}
+
+.sub {
+    color: #94a3b8;
+    margin-bottom: 30px;
+}
+
+/* STATS */
+.stats {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.stats div {
+    background: #020617;
+    padding: 20px;
+    width: 23%;
+    border-radius: 12px;
+    font-size: 18px;
+}
+
+/* TEXT */
+#text-box {
+    background: #020617;
+    padding: 20px;
+    border-radius: 10px;
+    font-size: 20px;
+    margin-bottom: 15px;
+    text-align: left;
+    line-height: 1.6;
+}
+
+.correct {
+    color: #22c55e;
+}
+
+.wrong {
+    color: #ef4444;
+    text-decoration: underline;
+}
+
+.active {
+    border-bottom: 2px solid #6366f1;
+}
+
+/* INPUT */
+#input {
+    width: 100%;
+    padding: 15px;
+    font-size: 18px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    margin-bottom: 15px;
+}
+
+button {
+    padding: 12px 30px;
+    background: linear-gradient(to right, #22c55e, #3b82f6);
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
